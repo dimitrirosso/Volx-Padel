@@ -1,0 +1,6 @@
+{
+  "name": "Volx Padel",
+  "description": "Clube de padel em Porto Alegre, RS. Mais do que jogar padel — uma experiência para quem vive o esporte no bairro Floresta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
